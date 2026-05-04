@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.npm
+.yarn
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Builds
+ios/
+android/
+*.ipa
+*.apk
+*.aab
+
+# Misc
+*.tsbuildinfo
