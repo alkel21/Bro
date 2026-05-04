@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "KeyAuth SaaS",
+    "slug": "keyauth-saas-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "keyauthsaas",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0F19"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.keyauth.saasapp"
+    },
+    "android": {
+      "package": "com.keyauth.saasapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B0F19"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "",
+      "EXPO_PUBLIC_KEYAUTH_NAME": "",
+      "EXPO_PUBLIC_KEYAUTH_OWNERID": "",
+      "EXPO_PUBLIC_KEYAUTH_VERSION": "1.0",
+      "EXPO_PUBLIC_KEYAUTH_API_VERSION": "1.3"
+    }
+  }
+}
